@@ -38,7 +38,7 @@ brew install --cask sonokr/tap/rim
 open /Applications/Rim.app
 ```
 
-You can also download [Rim 0.1.7](https://github.com/sonokr/screenbar-releases/releases/tag/v0.1.7) directly. The archive contains a Universal Binary for Apple Silicon and Intel; Intel hardware has not been verified.
+You can also download [Rim 0.1.7](https://github.com/sonokr/rim-releases/releases/tag/v0.1.7) directly. The archive contains a Universal Binary for Apple Silicon and Intel; Intel hardware has not been verified.
 
 This build is **ad-hoc signed and not notarized by Apple**. macOS may block the first launch. Verify the source and follow [Apple's guidance](https://support.apple.com/102445) to allow it in **System Settings → Privacy & Security**, if appropriate. Quarantine is preserved; no macOS security settings are changed by the Cask.
 
@@ -58,6 +58,6 @@ When launched from the build directory, macOS currently reports launch-at-login 
 
 ## Reporting issues
 
-Open an [issue](https://github.com/sonokr/screenbar-releases/issues) with your macOS version, display setup, steps to reproduce, expected behavior, and actual behavior. Remove display names, identifiers, or other information you do not want to share before posting diagnostics.
+Open an [issue](https://github.com/sonokr/rim-releases/issues) with your macOS version, display setup, steps to reproduce, expected behavior, and actual behavior. Remove display names, identifiers, or other information you do not want to share before posting diagnostics.
 
 Rim uses private macOS APIs, so OS updates may affect its behavior.
